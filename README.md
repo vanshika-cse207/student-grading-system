@@ -1,2 +1,18 @@
 # student-grading-system
-Developed a Student Grading System using Python featuring an admin login system, student record management, and average grade calculation. Implemented using core concepts like lists, dictionaries, functions, and the statistics module.
+This is a  Python-Based grading system project
+
+##features
+  Admin login system
+  Add student grades
+  Remove student
+  Calculate average grades
+
+##Technologies Used
+   Python
+   Lists & Dictionaries
+   Statistics module
+
+## How To Run
+  1. Open terminal
+  2. Run: python grading_system.py
+  
